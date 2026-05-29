@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Reporte | Panel de Administración</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />   
+    <link rel="stylesheet" href="Style_Panel.css">
+</head>
+<body>
+    <div class="container"> 
+        <aside>
+            <div class="top">
+                <div class="logo">
+                    <img src="Imagenes/Logo_Institucion.png" alt="Logo">
+                    <h2>EGA <span class="danger">TOR</span></h2>
+                </div>
+                <div class="close" id="close-btn">
+                    <span class="material-symbols-outlined"> close </span>
+                </div>
+            </div>
+
+           <div class="sidebar">
+                <a href="Dashboard.html">
+                    <span class="material-symbols-outlined"> space_dashboard </span>
+                    <h3>Panel Principal</h3>
+                </a>
+
+                <a href="Panel.html">
+                    <span class="material-symbols-outlined">assignment</span>
+                    <h3>Reportes</h3>
+                </a>
+
+                <a href="Edificios.html">
+                    <span class="material-symbols-outlined">apartment</span>
+                    <h3>Edificios</h3>
+                </a>
+
+                <a href="Personal.html">
+                    <span class="material-symbols-outlined"> person </span>
+                    <h3>Personal</h3>
+                </a>
+
+                <a href="Analisis.html">
+                    <span class="material-symbols-outlined"> monitoring </span>
+                    <h3>Analisis</h3>
+                </a>
+
+                <a href="Login.html">
+                    <span class="material-symbols-outlined"> logout </span>
+                    <h3>Cerrar Sesión</h3>
+                </a>
+            </div>
+        </aside>
+
+        <main>
+            <div class="main-header" style="flex-wrap: wrap; gap: 1rem;">
+                <div class="header-title" style="display: flex; align-items: center; gap: 1rem;">
+                    <a href="Panel.html" class="back-btn"><span class="material-symbols-outlined">arrow_back</span></a>
+                    <h1 style="margin: 0;">Reporte <span class="text-muted" id="det-id">Cargando...</span></h1>
+                </div>
+                
+                <div class="header-right">
+                    <div class="theme-toggler">
+                        <span class="material-symbols-outlined active"> light_mode </span>
+                        <span class="material-symbols-outlined"> dark_mode </span>
+                    </div>
+                    <div class="profile">
+                        <div class="info">
+                            <p>Hey, <b>Usuario</b></p>
+                            <small class="text-muted">Admin</small>
+                        </div>
+                        <div class="profile-photo">
+                            <img src="Imagenes/Logo_Institucion.png" alt="Perfil">
+                        </div>                  
+                    </div>
+                </div>
+            </div>
+
+            <div class="report-layout">
+                
+                <div class="report-main">
+                    <div class="detail-card">
+                        <div class="card-header-flex">
+                            <span class="badge-orange" id="det-estado-badge">Cargando...</span>
+                            <small class="text-muted"><span class="material-symbols-outlined" style="font-size: 1rem; vertical-align: middle;">schedule</span> <span id="det-fecha-top"></span></small>
+                        </div>
+                        
+                        <h2 style="margin: 1.5rem 0;">Detalles de la Solicitud de Mantenimiento</h2>
+                        
+                        <div class="info-grid-4">
+                            <div class="info-item">
+                                <small class="text-muted">NOMBRE DEL REPORTERO</small>
+                                <h3 id="det-reportero">Cargando...</h3>
+                            </div>
+                            <div class="info-item">
+                                <small class="text-muted">FECHA DEL REPORTE</small>
+                                <h3 id="det-fecha">Cargando...</h3>
+                            </div>
+                            <div class="info-item">
+                                <small class="text-muted">TIPO DE UBICACIÓN</small>
+                                <h3 style="display: flex; align-items: center; gap: 0.4rem;">
+                                    <span class="material-symbols-outlined" style="color: var(--color-primary);">school</span> <span id="det-tipo">Cargando...</span>
+                                </h3>
+                            </div>
+                            <div class="info-item">
+                                <small class="text-muted">EDIFICIO / AULA</small>
+                                <h3 id="det-ubicacion">Cargando...</h3>
+                            </div>
+                        </div>
+
+                        <h4 class="section-subtitle">COMENTARIOS DEL REPORTERO</h4>
+                        <div class="quote-box">
+                            <p id="det-notas">Cargando notas...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="report-sidebar">
+                    <div class="detail-card">
+                        <h3 style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span class="material-symbols-outlined" style="color: var(--color-success);">task_alt</span> Estado de Atención
+                        </h3>
+                        
+                        <div class="status-alert">
+                            <p class="text-muted text-center" id="estado-atencion-texto">Este reporte aún no ha sido marcado como atendido.</p>
+                            <button class="btn-submit" id="btn-marcar-atendido" style="width: 100%; margin-top: 1rem; justify-content: center;">
+                                <span class="material-symbols-outlined">check_circle</span> Marcar como Atendido
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="Script_Panel.js"></script>
+</body>
+</html>
